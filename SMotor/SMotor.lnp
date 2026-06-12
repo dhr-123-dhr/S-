@@ -1,0 +1,26 @@
+--cpu=Cortex-M4.fp
+"smotor\startup_stm32f407xx.o"
+"smotor\main.o"
+"smotor\stm32f4xx_it.o"
+"smotor\stm32f4xx_hal_msp.o"
+"smotor\motor.o"
+"smotor\stm32f4xx_hal_tim.o"
+"smotor\stm32f4xx_hal_tim_ex.o"
+"smotor\stm32f4xx_hal_rcc.o"
+"smotor\stm32f4xx_hal_rcc_ex.o"
+"smotor\stm32f4xx_hal_flash.o"
+"smotor\stm32f4xx_hal_flash_ex.o"
+"smotor\stm32f4xx_hal_flash_ramfunc.o"
+"smotor\stm32f4xx_hal_gpio.o"
+"smotor\stm32f4xx_hal_dma_ex.o"
+"smotor\stm32f4xx_hal_dma.o"
+"smotor\stm32f4xx_hal_pwr.o"
+"smotor\stm32f4xx_hal_pwr_ex.o"
+"smotor\stm32f4xx_hal_cortex.o"
+"smotor\stm32f4xx_hal.o"
+"smotor\stm32f4xx_hal_exti.o"
+"smotor\system_stm32f4xx.o"
+--strict --scatter "SMotor\SMotor.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "SMotor.map" -o SMotor\SMotor.axf
